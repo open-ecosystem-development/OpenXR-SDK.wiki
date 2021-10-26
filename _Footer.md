@@ -14,3 +14,4 @@ Agendas:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/10
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/11
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/12
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/15
