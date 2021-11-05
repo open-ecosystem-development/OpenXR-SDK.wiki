@@ -4,6 +4,12 @@ Date: CET 2021-11-05 / CST 2021-11-05\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://futurewei.zoom.us/j/93902131841?pwd=OVJiTjlDU3R1THJiYVZsVGROQmZMUT09](https://futurewei.zoom.us/j/93902131841?pwd=OVJiTjlDU3R1THJiYVZsVGROQmZMUT09) \
 Agendas:
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/3
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/5
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/19
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/20
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/21
 
 
