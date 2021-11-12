@@ -6,11 +6,21 @@ Venue: [https://futurewei.zoom.us/j/93902131841?pwd=OVJiTjlDU3R1THJiYVZsVGROQmZM
 Agendas:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
+  - SDK team replies they are still looking into it.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/3
+  - Develoepr confirms that the buttons are working now using the new OpenXR mapping paths. The only issue is that left/right controllers are still reverted and FxR is still using a workaround for that. SDK team mentioned it's working in the demo. Develoepr: it could be related to the subaction path issue too.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/5
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/17
+  - SDK team explains that is going to be fixed with "Fix the bug of 6dof helmet posture transmission", which was later than other tasks in the plan. Conversation about the priority of the task, and decision to make that task the highest priority, SDK team will update the issue and the estimated times of the plan. Developer explains the progress of the trackpad implementation and mentions some of the issues found:
+    - XR_TYPE_ACTION_STATE_VECTOR2F was not working and had to make extra code. SDK team mentioned to try a different path " /user/hand/left/input/trackpad/value" to use the Vector2F.
+    - Developer mentioned the values should be between -1.0 and 1.0 instead of 0.0 to 1.0 based on the OpenXR standard. Not urgent since using a workaround is easy to make the conversion.
+    - SDK team confirmed the trackpad error range is 0.05, and we need to ignore scrolling values less than that
+    - Developer mentioned an issue about only the first controller queries getting correct values for the trackpad. SDK team replied that it's working in the 6DOF demo for both controllers. Developer mentioned that a difference could be that FxR is using different actions with a single subactionpath and the demo is using single actions with multiple subactionpaths. Agreed on testing the demo and confirming if using subactionpaths works
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/19
+  - Developer looked into the low microphone issue, found the source of the problem but the fixes didn't work, added more details on the issue.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/20
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/21
+  - SDK team confirmed that it's a bug in the SDK and is already in the plan
 
 
 ***
