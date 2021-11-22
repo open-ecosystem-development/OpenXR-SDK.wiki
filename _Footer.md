@@ -18,6 +18,8 @@ Agendas:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
 
+***
+
 Date: CET 2021-11-19 / CST 2021-11-19\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/172684723](https://welink.zhumu.com/j/172684723) \
@@ -35,6 +37,8 @@ Agendas:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/3
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
+
+***
 
 Date: CET 2021-11-05 / CST 2021-11-05\
 Time: CET 9:00AM / CST 4:00PM\
