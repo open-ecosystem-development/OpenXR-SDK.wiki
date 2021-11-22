@@ -21,6 +21,7 @@ Agendas:
 ***
 
 CANCELED
+
 Date: CET 2021-11-19 / CST 2021-11-19\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/172684723](https://welink.zhumu.com/j/172684723) \
