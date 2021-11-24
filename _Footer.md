@@ -1,8 +1,8 @@
 ### OpenXR-SDK Meeting
 
-Date: CET 2021-11-23 / CST 2021-11-23\
+Date: CET 2021-11-24 / CST 2021-11-24\
 Time: CET 9:00AM / CST 4:00PM\
-Venue: [https://welink.zhumu.com/j/152628116](https://welink.zhumu.com/j/152628116) \
+Venue: [https://welink.zhumu.com/j/151894041](https://welink.zhumu.com/j/151894041) \
 Agendas:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/22
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/20
@@ -22,23 +22,17 @@ Agendas:
 
 CANCELED
 
+Date: CET 2021-11-23 / CST 2021-11-23\
+Time: CET 9:00AM / CST 4:00PM\
+Venue: [https://welink.zhumu.com/j/152628116](https://welink.zhumu.com/j/152628116) \
+
+***
+
+CANCELED
+
 Date: CET 2021-11-19 / CST 2021-11-19\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/172684723](https://welink.zhumu.com/j/172684723) \
-Agendas:
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/22
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/20
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/19
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/17
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/15
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/12
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/10
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/9
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/8
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/5
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/3
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
 
 ***
 
