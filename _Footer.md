@@ -24,7 +24,7 @@ CANCELED
 
 Date: CET 2021-11-23 / CST 2021-11-23\
 Time: CET 9:00AM / CST 4:00PM\
-Venue: [https://welink.zhumu.com/j/152628116](https://welink.zhumu.com/j/152628116) \
+Venue: [https://welink.zhumu.com/j/152628116](https://welink.zhumu.com/j/152628116)
 
 ***
 
@@ -32,7 +32,7 @@ CANCELED
 
 Date: CET 2021-11-19 / CST 2021-11-19\
 Time: CET 9:00AM / CST 4:00PM\
-Venue: [https://welink.zhumu.com/j/172684723](https://welink.zhumu.com/j/172684723) \
+Venue: [https://welink.zhumu.com/j/172684723](https://welink.zhumu.com/j/172684723)
 
 ***
 
