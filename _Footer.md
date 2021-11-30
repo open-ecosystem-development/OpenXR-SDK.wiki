@@ -4,20 +4,33 @@
 Date: CET 2021-11-25 / CST 2021-11-25\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/180549643](https://welink.zhumu.com/j/180549643) \
-Agendas:
+Minutes:
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/22
+  - Developer has fixed several of the listed issues.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/20
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/19
+  - Developer: when you connect the headset we would like HarmonyOS to choose the microphone from the headset as the default device. Is that the responsibility of your team or a different team? Currently, the microphone is still the mobile phone one so the volume is low. Doing this in Gecko is difficult because it doesn't have device selection but this might be something the HarmonyOS team or the SDK team can do. It makes sense that you default to the microphone of the device, as the mobile phone can be far away. SDK team: we will investigate that.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/17
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/15
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/12
-* https://github.com/hms-ecosystem/OpenXR-SDK/issues/10
+  - Developer: we will implement everything for Oculus Quest 2, and then you can use our implementation as a test case for the OpenXR SDK. You can use our app as a test case. SDK Team: This is in the to-do list, but it might take some months.
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/11
+  - SDK team - please add maximum priority to this issue so we can focus on that.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/9
+  - Developer: We can close this issue because we are already doing the things described there, and the only pending bits are tracked in other issues. We will close the issue later.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/8
+  - Developer: Please publish the profile in the link that is in the issue, so that it is available for the developers. SDK team: The profile is on its way, and we checked-in in the demo, but it also depends on the manager to determine when to release our latest SDK (we don't know when). Ok with publishing profile in this issue.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/5
+  - Developer clarified the requirements and provided workarounds is not the correct solution. SDK team: unfortunately we cannot provide an answer. We will discuss with colleagues and managers and if we have any other information we will update the issue for you.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/3
+  - Developer is waiting for the fix and uses a workaround still for now. SDK team: could take 1-2 months to fix this in the SDK.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/2
+  - SDK team: that seems like an easy issue. In one week it should be fixed. We will update in the issue.
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/1
+  - Developer was able to use XR_TYPE_ACTION_STATE_VECTOR2F but only with a single XR action set. It works that way, but there is a bug when trying to create different XR action sets, only one works. SDK team: will check and update progress in the issue.
+* Other issues:
+  - #2 is the most important. #11 would be the second one. #5 would be the 3rd one.
+  - Developer: Right now it is working well for #5, although it is a workaround. The other two (#2, #11) have more impact. At some point, we would like to remove the workarounds, but this doesn't have an impact for the users.
 
 ***
 
