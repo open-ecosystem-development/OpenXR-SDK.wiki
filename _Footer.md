@@ -2,7 +2,7 @@
 
 Date: CET 2021-11-25 / CST 2021-11-25\
 Time: CET 9:00AM / CST 4:00PM\
-Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491) \
+Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491)
 
 ***
 
