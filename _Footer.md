@@ -1,6 +1,6 @@
 ### OpenXR-SDK Meeting
 
-Date: CET 2021-11-25 / CST 2021-11-25\
+Date: CET 2022-03-11 / CST 2022-03-11\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491)
 
