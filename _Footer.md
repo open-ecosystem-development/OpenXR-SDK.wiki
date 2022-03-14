@@ -2,7 +2,7 @@
 
 Date: CET 2022-03-11 / CST 2022-03-11\
 Time: CET 9:00AM / CST 4:00PM\
-Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491)
+Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491) \
 Minutes:
 
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/26
