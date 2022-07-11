@@ -1,8 +1,8 @@
 ### OpenXR-SDK Meeting
 
-Date: TBD
-Time: TBD
-Venue: [https://welink.zhumu.com/j/217384279](https://welink.zhumu.com/j/217384279) \
+Date: TBD \
+Time: TBD \
+Venue:  \
 Minutes:
 
 * https://github.com/hms-ecosystem/OpenXR-SDK/issues/37
