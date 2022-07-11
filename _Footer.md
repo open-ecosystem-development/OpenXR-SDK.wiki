@@ -1,7 +1,7 @@
 ### OpenXR-SDK Meeting
 
-Date: CET 2022-07-12 / CST 2022-07-12\
-Time: CET 11:00AM / CST 5:00PM\
+Date: TBD
+Time: TBD
 Venue: [https://welink.zhumu.com/j/217384279](https://welink.zhumu.com/j/217384279) \
 Minutes:
 
