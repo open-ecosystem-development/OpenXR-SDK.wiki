@@ -1,5 +1,21 @@
 ### OpenXR-SDK Meeting
 
+Date: CET 2022-07-12 / CST 2022-07-12\
+Time: CET 11:00AM / CST 5:00PM\
+Venue: [https://welink.zhumu.com/j/217384279](https://welink.zhumu.com/j/217384279) \
+Minutes:
+
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/37
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/36
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/35
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/34
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/33
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/32
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/30
+* https://github.com/hms-ecosystem/OpenXR-SDK/issues/8
+
+***
+
 Date: CET 2022-03-11 / CST 2022-03-11\
 Time: CET 9:00AM / CST 4:00PM\
 Venue: [https://welink.zhumu.com/j/180357491](https://welink.zhumu.com/j/180357491) \
